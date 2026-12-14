@@ -1488,6 +1488,7 @@ body[data-lang="en"] .title2 {
   left: 50%;
   transform: translateX(-50%);
   position: absolute;
+  justify-content: center;
 }
 .list-subtitle p {
   font-weight: 400;
@@ -1566,9 +1567,19 @@ body[data-lang="en"] .title2 {
 
   }
   .firstcolona div{
+    position: relative;
     width: 100%;
     min-width: 0;
   }
+  .firstcolona > div::after {
+  content: "";                    /* без этого элемент не появится */
+  position: absolute;
+  top: 45px;                         /* позицию подгонишь сам */
+  right: 50px;
+  height: 80px;                  /* длина линии */
+  border-left: 1px solid #bcbcbc; /* сама серая линия */
+}
+
   .price-list {
     flex-direction: column;
   }
@@ -1619,7 +1630,7 @@ body[data-lang="en"] .title2 {
     font-size: 10px;
   }
   .list-block {
-  padding-top: 60px;
+  margin-top: 60px;
 }
   .price-title {
     margin: 40px;
@@ -1678,6 +1689,7 @@ body[data-lang="en"] .title2 {
   }
   .list-subtitle {
     bottom: 10px;
+    justify-content: center;
   }
   .list-subtitle p {
     font-size: 12px;
@@ -1689,6 +1701,7 @@ body[data-lang="en"] .title2 {
   body[data-lang="pl"] .main-text3{
     max-width: 110px;
   }
+ 
 }
 /* --------------
 ----------------
