@@ -1567,7 +1567,7 @@ body[data-lang="en"] .title2 {
   }
   .firstcolona div{
     width: 100%;
-    
+    min-width: 0;
   }
   .price-list {
     flex-direction: column;
