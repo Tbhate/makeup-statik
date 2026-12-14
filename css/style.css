@@ -707,16 +707,18 @@ body[data-lang="pl"] .main-text7 {
 }
 .status {
   font-family: "Cormorant Garamond", serif;
-
-  position: absolute;
-  bottom: 222px;
-  font-size: 30px;
-  font-weight: 300;
-  color: #0000008e;
-
-  left: 50%;
-  transform: translateX(-50%);
+  position: static;
+  margin-top: 24px;
+  min-height: 1.4em;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 400;
+  color: #000000b0;
   transition: all 0.4s ease;
+}
+.status a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 @media (max-width: 768px) {
@@ -733,8 +735,8 @@ body[data-lang="pl"] .main-text7 {
     transform: translateX(0px) translateY(0px);
   }
   .status {
-    bottom: 30px;
-    font-size: 14px;
+    margin-top: 18px;
+    font-size: 15px;
   }
   .line {
     padding-top: 1640px;
@@ -1400,7 +1402,7 @@ body[data-lang="en"] .title2 {
   background-color: #fff;
   border-radius: 60px;
   display: flex;
-  gap: 75px;
+  /* gap: 75px; */
 }
 .list h4 {
   max-width: 771px;
@@ -1525,7 +1527,8 @@ body[data-lang="en"] .title2 {
   transform: translateX(-50%);
   position: absolute;
   width: 90%;
-  justify-content: space-between;
+  /* justify-content: space-between; */
+  justify-content: center;
   display: flex;
 }
 
@@ -1548,7 +1551,7 @@ body[data-lang="en"] .title2 {
     display: none;
   }
   .firstcolona {
-    border-right: 1px #bcbcbc solid;
+    /* border-right: 1px #bcbcbc solid; */
     padding-right: 18px;
   }
   .price-list {
@@ -1556,6 +1559,7 @@ body[data-lang="en"] .title2 {
   }
   .list {
     gap: 7px;
+    justify-content: center;
     padding: 70px 30px 160px 30px;
   }
   .list h4 {
